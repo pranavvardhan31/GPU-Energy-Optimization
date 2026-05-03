@@ -1,0 +1,2 @@
+model,language,total_energy_joules,time_seconds
+meta-llama/Llama-3.2-3B-Instruct,English,580531.1399999857,2368.121018409729

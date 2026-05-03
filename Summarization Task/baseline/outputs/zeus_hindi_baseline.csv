@@ -1,0 +1,2 @@
+model,language,total_energy_joules,time_seconds
+meta-llama/Llama-3.2-3B-Instruct,Hindi,220965.41399999987,928.6435294151306
